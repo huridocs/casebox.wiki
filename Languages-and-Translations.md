@@ -1,3 +1,10 @@
+# Languages and Translations
+
+**Content**:
+- [Adding new languages to Casebox](#adding-new-languages-to-casebox)
+- [Adding translations for the Casebox UI](#adding-translations-for-the-casebox-ui)
+- [Adding translations for arbitrary objects](#adding-translations-for-arbitrary-objects)A
+
 ## Adding new languages to Casebox
 
 Before translations for new languages can be added, you need to add the language to the Casebox configuration.
