@@ -4,6 +4,7 @@
 - [Adding new languages to Casebox](#adding-new-languages-to-casebox)
 - [Adding translations for the Casebox UI](#adding-translations-for-the-casebox-ui)
 - [Adding translations for arbitrary objects](#adding-translations-for-arbitrary-objects)
+- [Known Issues](#known-issues)
 
 ## Adding new languages to Casebox
 
@@ -152,3 +153,7 @@ object id,en,fr,de
 #343,Dog,Chien,Hund
 #542,Cat,Chat,Katze
 ```
+
+## Known Issues
+
+Adding some languages causes some errors at the moment. For example, the Indonesian language has an alpha-2 code of `id` which conflicts with the `id` column of the `translations` table. Changing to an alpha-3 code or a different 2-character code also leads to errors or weird behavior (e.g. empty UI after logging in). We have not yet figured this out nor found a workaround, we'll update this when we find a solution.
