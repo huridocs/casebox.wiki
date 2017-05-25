@@ -3,7 +3,7 @@
 **Content**:
 - [Adding new languages to Casebox](#adding-new-languages-to-casebox)
 - [Adding translations for the Casebox UI](#adding-translations-for-the-casebox-ui)
-- [Adding translations for arbitrary objects](#adding-translations-for-arbitrary-objects)A
+- [Adding translations for arbitrary objects](#adding-translations-for-arbitrary-objects)
 
 ## Adding new languages to Casebox
 
