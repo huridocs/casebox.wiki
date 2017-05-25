@@ -1,6 +1,6 @@
 # Languages and Translations
 
-**Content**:
+**Contents**:
 - [Adding new languages to Casebox](#adding-new-languages-to-casebox)
 - [Adding translations for the Casebox UI](#adding-translations-for-the-casebox-ui)
 - [Adding translations for arbitrary objects](#adding-translations-for-arbitrary-objects)
@@ -131,6 +131,8 @@ For example, to import the file `~/thesauri_translations.csv` into the core name
 ```bash
 php import_objects_translations.php -c mycore -f ~/thesauri_translations.csv
 ```
+
+After running the script, you should [reindex the solr core](https://www.casebox.org/dev/docs/howto/).
 
 #### Format of CSV file format
 
