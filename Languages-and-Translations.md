@@ -135,7 +135,7 @@ php import_objects_translations.php -c mycore -f ~/thesauri_translations.csv
 
 After running the script, you should [reindex the solr core](https://www.casebox.org/dev/docs/howto/).
 
-#### Format of CSV file format
+#### Format of CSV file
 
 The first row of the CSV file should contain column headers, the first column is reserved for the ID's of the objects and can be called anything, the rest of the columns should be for the languages to translate, each named using the language's alpha-2 code. Each row after that should be for each object to translate. The ID's should match the ID of the objects in Casebox, they may optionally be prefixed with a hash `#` symbol.
 
