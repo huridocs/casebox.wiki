@@ -60,6 +60,7 @@ id,pid,name,en,fr,...
 
 If we want to add the Spanish language, we add column `es`:
 ```sql
-ALTER TABLE `translations` 
+ALTER TABLE `translations` ADD `es` VARCHAR(250) AFTER `fr`;
 ```
+
 ## Adding translations for arbitrary objects
