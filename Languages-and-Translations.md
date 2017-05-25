@@ -42,7 +42,7 @@ INSERT INTO `config` (`param`, `value`) VALUES ('language_es',
 ```
 
 ***
-**Note**: You can also add core-specific language config in the core's database `config` table using the same steps.
+**Note**: You can also add core-specific language config in the core's database `config` table using the same steps. Adding them to the `config` of the core will make the languages appear in the Languages drop down when the user is logged in.
 ***
 
 ## Adding translations for the Casebox UI
@@ -97,3 +97,49 @@ php languages_update_js_files.php
 ***
 
 ## Adding translations for arbitrary objects
+
+This section complements the [Multilingual section](https://www.casebox.org/dev/docs/multilingual/) of the Dev docs on the official website. Follow the link to learn more about how Casebox handles objects translations.
+
+Assuming you've already [added the languages](#adding-new-languages-to-casebox) you want to translate to, Casebox provides a way to add translations for arbitrary objects created by the user and then display the correct version of the text depending the language the logged-in user has selected.
+
+### Step 1: Add field for each language to template
+
+For each language you want to add translations for, you need to create a field called `language_$lg` (where `$lg` is the alpha-2 code of the language) on the template used to create the objects you want to translate (or the Templates template to make it part of all templates). Casebox creates dynamic Solr columns for these fields so you don't have to specify a `solr_column_name` (see the Dev docs link above for more info).
+
+Once the fields are created, you can edit the objects you want to translate and populate values for the new `title_$lg` fields. If you need to translate a lot of objects at once, consider using the provided script following the instructions in [Step 2](#importing-translations-from-script).
+
+### Step 2: Importing translations from script
+
+The `bin` directory contains a PHP script `import_objects_translations.php` that can be used to import translations for arbitrary objects from a CSV file. The script only works for objects of type `object` (such as Thesauri items, cases, etc.), basically any item in the core's `objects` table.
+
+Usage:
+```bash
+php import_objects_translations.php -c <corename> -f <file>
+```
+where:
+- **corename** is the name of Casebox core to import the translations to, **without** the `cb_` prefix
+- **file** the path of the CSV file to import
+
+For example, to import the file `~/thesauri_translations.csv` into the core named `mycore`, run:
+```bash
+php import_objects_translations.php -c mycore -f ~/thesauri_translations.csv
+```
+
+#### Format of CSV file format
+
+The first row of the CSV file should contain column headers, the first column is reserved for the ID's of the objects and can be called anything, the rest of the columns should be for the languages to translate, each named using the language's alpha-2 code. Each row after that should be for each object to translate. The ID's should match the ID of the objects in Casebox, they may optionally be prefixed with a hash `#` symbol.
+
+Examples of valid CSV files:
+
+```csv
+ID,en,fr
+1,Cheese,Fromage
+2,Yes,Oui
+```
+or
+
+```csv
+object id,en,fr,de
+#343,Dog,Chien,Hund
+#542,Cat,Chat,Katze
+```
