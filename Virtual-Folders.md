@@ -1,7 +1,8 @@
 # Virtual Folders
 
 **Contents**:
-[Introduction](#introduction)
+
+- [Introduction](#introduction)
 
 ## Introduction
 
