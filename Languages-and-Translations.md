@@ -4,7 +4,7 @@
 - [Adding new languages to Casebox](#adding-new-languages-to-casebox)
 - [Adding translations for the Casebox UI](#adding-translations-for-the-casebox-ui)
 - [Adding translations for arbitrary objects](#adding-translations-for-arbitrary-objects)
-- [Known Issues](#known-issues)
+- [Troubleshooting and FAQ](#troubleshooting-and-faq)
 
 ## Adding new languages to Casebox
 
@@ -181,6 +181,37 @@ object id,en,fr,de
 #542,Cat,Chat,Katze
 ```
 
-## Known Issues
+## Troubleshooting and FAQ
 
-Adding some languages causes some errors at the moment. For example, the Indonesian language has an alpha-2 code of `id` which conflicts with the `id` column of the `translations` table. Changing to an alpha-3 code or a different 2-character code also leads to errors or weird behavior (e.g. empty UI after logging in). We have not yet figured this out nor found a workaround, we'll update this when we find a solution.
+### Can I use a different 2-character code from the official alpha-2 of the language?
+
+**Yes**.
+
+You can use a different 2-character code for the language you want to add. The code that you choose should be used consistently as the language identifier in the `config` table, as the column name in the `translations` table as well as in the commands and csv file inputs.
+
+This can sometimes be a necessary resort for example when the official alpha-2 code of the language you want to add is already in use by another language or by another column in the `translations` table.
+
+Examples:
+
+- If you have different translations for Mainland Mandarin Chinese and Taiwanese Mandarin (zh_CN and zh_TW), you can use a different code from `tw` on one of the languages.
+
+- Bahasa Indonesia has `id` as the official alpha-2 code, which is already used as the id column of the `translations` table, so a different code is necessary.
+
+### Can I use a language code of more than 2 characters?
+
+**No**.
+
+The language code used as identifier in configuration and translations must have **exactly 2** characters.
+
+### I have added language entries in the `languages` param of the `config` table but I get errors when I run Casebox.
+
+If a language is registered in `config`, whether global or core-specific, it must also be added as column in the `cb__casebox.translations` table. Otherwise DB errors will occur and the Casebox UI might not load.
+
+### I have imported new UI translations but I see no change on the UI.
+
+Make sure to also generate the translations JS files using [these steps](#step-2-update-js-language-files).
+It is also possible that the browser is displaying old cached values, clear the browser data and reload the page to try again.
+
+### I have made errors in translations, how can I make corrections?
+
+Update the CSV file with correct translations and run the appropriate commands again.
