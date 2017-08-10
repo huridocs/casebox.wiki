@@ -3,6 +3,7 @@
 **Contents**:
 
 - [Introduction](#introduction)
+- [Usage](#usage)
 
 ## Introduction
 
