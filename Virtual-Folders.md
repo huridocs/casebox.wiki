@@ -45,7 +45,7 @@ For example, if you have template `person` with a `gender` field. You can create
   "show_count": true
 }
 ```
-* Run SOLR reindex core script again
+* Run SOLR reindex core script again and reload browser
 ```sh 
     $ php bin/solr_reindex_core.php -c corename -al
 ```
