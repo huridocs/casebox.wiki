@@ -13,9 +13,9 @@ For example, if you have template `person` with a `gender` field. You can create
 
 ## Usage
 * Add `solr_column_name` value to field ie. `gender_i`
-* Run SOLR reindex core script
+* Run update SOLR fields script
 ```sh 
-    $ php bin/solr_reindex_core.php -c corename -al
+    $ php bin/update_solr_prepared_data.php -c corename -at
 ```
 * Add or edit facet configs as _Config json option_ variable in `System/Config/facet_configs`
 ```json
