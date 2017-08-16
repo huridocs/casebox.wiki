@@ -9,3 +9,4 @@
 
 # For Developers
 * [Updating field names](https://github.com/huridocs/casebox/wiki/Updating-field-names)
+* [Virtual folders](https://github.com/huridocs/casebox/wiki/Virtual-Folders)
