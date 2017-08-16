@@ -1,0 +1,1 @@
+A user manual for litigation organization with several offices, cases, managers and lawyers.
