@@ -1,2 +1,10 @@
-User Guide
-For Developers
+# User Guide
+* How to use Casebox
+* Task management
+* Microsoft/Libra Office integration
+* Visualising complex legal cases
+* Charts
+* Tables
+* Frequently Asked Questions
+
+# For Developers
