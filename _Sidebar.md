@@ -1,5 +1,5 @@
 # User Guide
-* How to use Casebox
+* [How to use Casebox](https://github.com/huridocs/casebox/wiki/How-to-use-Casebox)
 * Task management
 * Microsoft/Libra Office integration
 * Visualising complex legal cases
