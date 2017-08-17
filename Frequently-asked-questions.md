@@ -55,17 +55,21 @@ To review and restore previous versions of a document, select the document and c
 ![casebox10](https://www.huridocs.org//wp-content/uploads/2017/08/Screen-Shot-2017-08-17-at-17.57.38.png)
 
 6. How can I add comments?
+
 Simply type text into the comment box and hit Control + Enter to post.
 
 7. Which browser should I use?
+
 We recommend using Google Chrome for running Casebox. Other browsers such as Mozilla Firefox or Safari will run Casebox as well, but PDF images may not be displayed properly.
 
 8. How do I add/delete or change the name of an office?
+
 An office (like anything else) is a record in Casebox. Offices are stored in /All Folders/Thesauri/Office/ folder.
 
 ![casebox11](https://www.huridocs.org//wp-content/uploads/2017/08/casebox11.png)
 
 9. How do I change the manager(s) of an office?
+
 An office has a "Managers" field, edit the office and update the field. The screenshot below shows that Ray Mack is a manager of New York office.
 
 ![casebox12](https://www.huridocs.org//wp-content/uploads/2017/08/casebox12.png)
