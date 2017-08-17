@@ -52,5 +52,30 @@ It is recommend that each organization that uses Casebox should have internal p
 
 To review and restore previous versions of a document, select the document and click on the expand folders icon in the preview. This is demonstrated in the two screenshots below.
 
-![casebox](https://www.huridocs.org//wp-content/uploads/2017/08/Screen-Shot-2017-08-17-at-17.57.38.png)
+![casebox10](https://www.huridocs.org//wp-content/uploads/2017/08/Screen-Shot-2017-08-17-at-17.57.38.png)
+
+6. How can I add comments?
+Simply type text into the comment box and hit Control + Enter to post.
+
+7. Which browser should I use?
+We recommend using Google Chrome for running Casebox. Other browsers such as Mozilla Firefox or Safari will run Casebox as well, but PDF images may not be displayed properly.
+
+8. How do I add/delete or change the name of an office?
+An office (like anything else) is a record in Casebox. Offices are stored in /All Folders/Thesauri/Office/ folder.
+
+![casebox11](https://www.huridocs.org//wp-content/uploads/2017/08/casebox11.png)
+
+9. How do I change the manager(s) of an office?
+An office has a "Managers" field, edit the office and update the field. The screenshot below shows that Ray Mack is a manager of New York office.
+
+![casebox12](https://www.huridocs.org//wp-content/uploads/2017/08/casebox12.png)
+
+10. Can I create new fields for a case?
+A case is also a record that has fields. Fields can be added/removed. The screenshot illustrates case fields available in the demo instance. A user may add/edit a field, however, this requires several steps and bit of tech savvy.
+
+![casebox13](https://www.huridocs.org///wp-content/uploads/2017/08/casebox13.png)
+
+11. How can I create new smart folders?
+Suppose you have hundreds of cases, and you'd like to have a smart folder that groups them by country, or by country and then by status. Casebox has a smart folder framework that allows developers to build new smart folders. This requires some PHP knowledge.
+
 
