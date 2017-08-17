@@ -4,7 +4,7 @@
 * [Microsoft/Libra Office integration](https://github.com/huridocs/casebox/wiki/Microsoft-Libra-Office-integration)
 * [Visualising complex legal cases](https://github.com/huridocs/casebox/wiki/Visualising-complex-legal-cases)
 * [Tables/Pivot tables and stacked bar charts](https://github.com/huridocs/casebox/wiki/tables-pivot)
-* Frequently Asked Questions
+* [Frequently Asked Questions](https://github.com/huridocs/casebox/wiki/Frequently-asked-questions)
 
 # For Developers
 * [Updating field names](https://github.com/huridocs/casebox/wiki/Updating-field-names)
