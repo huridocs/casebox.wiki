@@ -1,0 +1,8 @@
+In domestic litigation, a case may last for years, with a lot of back and forth: i.e. series of complains & decisions that affect each other (a court decision may declare void a previous one for). While working on case that has many actions, it's hard to keep track of all the connections between documents. Casebox can generate an interactive graph of the case, visually showing connections between documents (assuming we're creating these connections when entering a document). In the screenshot below, notice the "Preceding actions" and "Following actions" fields. When editing an action, you can drag&drop existing actions from the list to these fields, thus establishing in/out links between them.
+
+![casebox6](https://www.huridocs.org//wp-content/uploads/2017/08/casebox6.png)
+
+Casebox has several built-in data views: list, calendar, charts, tables (pivot table), and graph. By switching to graph view, the following graph will be generated. You can click on an action, and it will be previewed on the right. (Notice: the left tree is hidden in the screenshot to have more space for the graph.)
+
+This example shows an abstract graph, but in a real scenario, there might be different types of links 
+between actions (a decision voids another decision, or a decision satisfies yes/no a complaint). Different colors can be used for lines connecting the nodes, with textual hints on them. Contact us for more details if what you see here is applicable for your situation. Bottom line: having a standard way to visualize cases, helps a new lawyer of a case get on board very quickly. Or, when you want to ask your colleague for an advice, you just show him this quick overview of the case, explaining how things evolved.
