@@ -1,10 +1,9 @@
 # User Guide
 * [How to use Casebox](https://github.com/huridocs/casebox/wiki/How-to-use-Casebox)
-* [Task management](https://github.com/huridocs/casebox/wiki/Task-Management)
-* Microsoft/Libra Office integration
-* Visualising complex legal cases
-* Charts
-* Tables
+* [Task management](https://github.com/huridocs/casebox/wiki/Task-management)
+* [Microsoft/Libra Office integration](https://github.com/huridocs/casebox/wiki/Microsoft-Libra-Office-integration)
+* [Visualising complex legal cases](https://github.com/huridocs/casebox/wiki/Visualising-complex-legal-cases)
+* [Tables/Pivot tables and stacked bar charts](https://github.com/huridocs/casebox/wiki/tables-pivot)
 * Frequently Asked Questions
 
 # For Developers
