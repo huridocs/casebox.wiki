@@ -33,3 +33,24 @@ It is recommended that the assignee designate a specific color for each user ass
 To create a new content type, click “new” in the main menu and select from the list of content types you would like to add. To edit, simply click the item in the central panel. Then click the edit button that appears in the left-hand corner of the preview in the right side panel. 
 
 ![casebox9](https://www.huridocs.org//wp-content/uploads/2017/08/Screen-Shot-2017-08-17-at-17.54.53.png)
+
+5. How do I upload and edit documents?
+To upload a document to Casebox, click the “upload” button in the main menu. There are three ways to edit documents in Casebox:
+
+Downloading/Uploading and version tracking
+You can download documents from Casebox to your computer, edit them in any of your local applications and upload them back to Casebox. If you are using another application, such as Drop Box or Box for document management, this may the simplest option for you. 
+
+If the file you are uploading back to the system has the same name of a file already saved in Casebox, the system will ask you if you would like to replace that document or save your document as a new version of the previous document.  Casebox will allow you to keep several versions of document in one place. 
+
+Note on simultaneous editing:  Although two or more users can access the same document at the same time, only one user can edit a document at a time. Whenever multiple users try to access the same file simultaneously, only one of them will be granted first access, thus avoiding conflicts in accessing and editing a file. The user that opens the file first assumes ownership of the document and locks the file. Changes made by the user that opened the document first are saved. The other users have the option of viewing the file as ‘read only’ or wait for the document to be unlocked so that they can make changes.
+ 
+The other users have to wait for the first user to complete edits, save and close the document for them to make changes. Once the first user closes the document, ownership is passed to the next user in the queue and a notification appears on the user’s screen that the document is available for edit on the server. The user can edit the original document even if somebody is editing the latest version. When saving the new changes to the file, the user is notified of possible conflicts and is asked which action to choose. The actions are: Resolve individually, Keep changes or Discard all. 
+
+If the user chooses to resolve individually, they are allowed to make changes and save the file under a different file name so as not to erase the changes made by other users who have edited the file. Choosing to ‘keep all’ saves the current users’ changes to the document. Choosing to ‘discard all’ does not alter the file and the latest version created by previous users is stored in the server.
+
+It is recommend that each organization that uses Casebox should have internal policies on versioning of documents to store in Casebox. The best way would be to formulate a document renaming policy that will enable other users know the changes made to documents. While saving a new version of a document, a user can rename the file to include their name and time of edit. This would make it easy to track changes and avoid overwriting of other users’ changes.
+
+To review and restore previous versions of a document, select the document and click on the expand folders icon in the preview. This is demonstrated in the two screenshots below.
+
+![casebox](https://www.huridocs.org//wp-content/uploads/2017/08/Screen-Shot-2017-08-17-at-17.57.38.png)
+
