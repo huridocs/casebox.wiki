@@ -1,6 +1,6 @@
 # User Guide
 * [How to use Casebox](https://github.com/huridocs/casebox/wiki/How-to-use-Casebox)
-* Task management
+* [Task management](https://github.com/huridocs/casebox/wiki/Task-Management)
 * Microsoft/Libra Office integration
 * Visualising complex legal cases
 * Charts
