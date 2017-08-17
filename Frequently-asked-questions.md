@@ -27,3 +27,9 @@ It is recommended that the assignee designate a specific color for each user ass
 **Folder**— Folders are simply places for you and your team to organize your case files as you would on your computer. You can create custom folders according to your particular filing scheme. There is no limitation here.
 
 **Actions**- This content type has never been fully defined. We should decide whether to keep it and draw out a specific definition or whether to hide this as a content type.
+
+4. How do I create and edit content?
+
+To create a new content type, click “new” in the main menu and select from the list of content types you would like to add. To edit, simply click the item in the central panel. Then click the edit button that appears in the left-hand corner of the preview in the right side panel. 
+
+![casebox9](https://www.huridocs.org//wp-content/uploads/2017/08/Screen-Shot-2017-08-17-at-17.54.53.png)
