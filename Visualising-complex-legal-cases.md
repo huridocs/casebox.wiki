@@ -1,4 +1,4 @@
-In domestic litigation, a case may last for years, with a lot of back and forth: i.e. series of complaints and decisions that affect each other (a court decision may declare void a previous one for).Casebox can generate a case graph, visually showing connections between documents, assuming that we have created these connections when entering a document. In the screenshot below, notice the "Preceding actions" and "Following actions" fields. 
+In domestic litigation, a case may include series of complaints and decisions that affect each other. Casebox can generate a case graph, visually showing connections between documents, assuming that we have created these connections when entering a document. In the screenshot below, notice the "Preceding actions" and "Following actions" fields. 
 
 ![casebox6](https://www.huridocs.org//wp-content/uploads/2017/08/casebox6.png)
 
