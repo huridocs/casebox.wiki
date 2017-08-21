@@ -20,9 +20,7 @@ Preview panel (right):  displays the selected item in the Grid. It is composed o
 ![casebox03](https://www.huridocs.org//wp-content/uploads/2017/08/casebox_interface.png)
 
 4. Types of documents
-The database allows to register various types of documents. When you click on New in the middle screen, you will get a list of these documents. 
-
-Each type of document has a specific symbol, as follows: 
+The database allows to register various types of documents. When you click on New in the middle screen, you will get a list of these documents. Each type of document has a specific symbol, as follows: 
 
 ![casebox04](https://www.huridocs.org//wp-content/uploads/2017/08/caseboc_doctypes.png)
 
