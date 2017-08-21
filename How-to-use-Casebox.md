@@ -18,3 +18,20 @@ The Grid (middle): displays the contents of the selected folder.
 Preview panel (right):  displays the selected item in the Grid. It is composed of several smaller block. 
 
 ![casebox03](https://www.huridocs.org//wp-content/uploads/2017/08/casebox_interface.png)
+
+Types of documents
+The database allows to register various types of documents. When you click on New in the middle screen, you will get a list of these documents. 
+
+Each type of document has a specific symbol, as follows: 
+
+![casebox04](https://www.huridocs.org//wp-content/uploads/2017/08/caseboc_doctypes.png)
+
+Searching for records
+You can find a record that you registered previously by searching in the “Search Casebox” box. For more advanced searches, use the filters.
+
+![casebox05](https://www.huridocs.org//wp-content/uploads/2017/08/casebox_search.png)
+
+By right-clicking on a case or other record, you will be able to carry out various other functions with regard to that record.
+
+![casebox06](https://www.huridocs.org//wp-content/uploads/2017/08/otherfunctions_casebox.png)
+
