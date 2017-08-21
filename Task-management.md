@@ -1,4 +1,4 @@
-People can create tasks and assign one or several responsible users. Tasks, like folder and files, can be created anywhere. In the example below, a task is added to the "Evidence" folder of the "John v. US" case by Ray Mack, who assigned it to Erik Norman.
+You can create tasks and assign one or several responsible users. Tasks, like folder and files, can be created anywhere. In the example below, a task is added to the "Evidence" folder of the "John v. US" case by Ray Mack, who assigned it to Erik Norman.
 
 ![casebox2](https://www.huridocs.org/wp-content/uploads/2017/08/casebox1.png)
 
