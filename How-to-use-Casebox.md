@@ -1,6 +1,6 @@
 1. In order to get access to the database, you have to request an account (username and password) from your database administrator. 
 
-Use a strong password which you can remember easily (like the first letters of a phrase).Never share your login details with other users.
+Use a strong password which you can remember easily (like the first letters of a phrase). Never share your login details with other users.
 
 In case you would not remember your password, click on the link “Forgot password?”. You will receive an email in the account with which you were registered for Casebox, allowing you to reset your password.
 
