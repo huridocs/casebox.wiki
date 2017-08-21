@@ -1,0 +1,1 @@
+You can set user permissions through accessing “Users” on the top right corner. 
