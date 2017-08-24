@@ -6,7 +6,7 @@ The breakdown will be displayed by available categories. You can combine records
 
 ![casebox18](https://www.huridocs.org//wp-content/uploads/2017/08/filter_casebox-1.png) 
 
-You can find a record that you registered previously by searching in the “Search Casebox” box. For more advanced searches, use the filters.
+You can also find a record that you registered previously by searching in the “Search Casebox” box. For more advanced searches, use the filters.
 
 ![casebox05](https://www.huridocs.org//wp-content/uploads/2017/08/casebox_search.png)
 
