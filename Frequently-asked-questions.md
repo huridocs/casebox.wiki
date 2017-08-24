@@ -2,19 +2,19 @@
 
 There is a navigation in the central panel, which displays the user's exact location in the system.
 
-![casebox7](https://www.huridocs.org//wp-content/uploads/2017/08/casebox7-1.png)
+![casebox07](https://www.huridocs.org//wp-content/uploads/2017/08/navigate_casebox.png)
 
 2. What is “My Casebox”?
 
 On the left-side panel, there is a folder called “My Casebox”, where each user's documents are organised. The rest of the accessible contents are listed under “All Folders.”
 
-![casebox8](https://www.huridocs.org//wp-content/uploads/2017/08/casebox8.png)
+![casebox08](https://www.huridocs.org//wp-content/uploads/2017/08/mycasebox.png) 
 
 3. How do I create and edit content?
 
 To create a new content type, click “New” in the main menu and select from the list of content types you would like to add. To edit, simply click on the item in the central panel. Then click on the "Edit" that appears in the left-hand corner of the preview in the right side panel. 
 
-![casebox9](https://www.huridocs.org//wp-content/uploads/2017/08/Screen-Shot-2017-08-17-at-17.54.53.png)
+![casebox09](https://www.huridocs.org//wp-content/uploads/2017/08/edit_casebox.png)
 
 4. How do I upload and edit documents?
 
@@ -32,7 +32,7 @@ We recommend using Google Chrome, although other browsers, such as Mozilla Firef
 
 A case is a record that has fields. Fields can be added/removed. The screenshot illustrates case fields available in the demo instance.
 
-![casebox13](https://www.huridocs.org///wp-content/uploads/2017/08/casebox13.png)
+![casebox013](https://www.huridocs.org//wp-content/uploads/2017/08/fields_casebox.png)
 
 8. How can I create new smart folders?
 
