@@ -1,6 +1,6 @@
 1. Casebox is a web-based system, you can easily upload/download documents. You can attach files to any record by clicking “+” icon to the right of the Files or by “drag and drop”.
 
-![casebox06](https://www.huridocs.org//wp-content/uploads/2017/08/uploadfile_casebox.png)
+ ![casebox06](https://www.huridocs.org//wp-content/uploads/2017/08/uploadfile_casebox.png)
 
 You can also upload them by clicking “Upload”. Find the relevant file on the hard disk and click on it.
 
