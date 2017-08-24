@@ -7,3 +7,8 @@ Activity stream
 Activity stream gives a chronological overview of all the changes that have been made within a particular folder or on a particular case. It shows which records have been created and/or changed by who and when. Click on the nine dots, and select Activity stream.
 
 ![casebox16](https://www.huridocs.org//wp-content/uploads/2017/08/Screen-Shot-2017-08-24-at-12.25.24.png) 
+
+Users
+
+Users can modify and personalise their profiles. At the upper right corner, click on the "Account", and then select "Profile". See the first screenshot above. 
+
