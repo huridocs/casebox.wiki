@@ -25,10 +25,12 @@ Here is a list of 3 notifications received by Erik Norman in his email inbox:
 
 
 
+
 4. Similar to case smart folders, Casebox will group all tasks in smart folders. In two clicks you can see all active tasks that you have created for a specific user. In the screenshot below, Ray Mack has 3 active tasks created by the logged in user.
 
 
 ![casebox4](https://www.huridocs.org/wp-content/uploads/2017/08/casebox4.png)
+
 
 
 
