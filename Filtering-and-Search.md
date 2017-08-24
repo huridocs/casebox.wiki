@@ -1,1 +1,0 @@
-[Filtering and Search](https://github.com/huridocs/casebox/wiki/Filtering-and-search
