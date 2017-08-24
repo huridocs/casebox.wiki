@@ -4,7 +4,7 @@
 * [Task management](https://github.com/huridocs/casebox/wiki/Task-management)
 * [Working with files](https://github.com/huridocs/casebox/wiki/Working-with-files)
 * [Filtering and Search](https://github.com/huridocs/casebox/wiki/Filtering-and-search)
-* [Tables/Pivot tables and stacked bar charts](https://github.com/huridocs/casebox/wiki/tables-pivot)
+* [Pivot tables and Charts](https://github.com/huridocs/casebox/wiki/Pivot-Charts)
 * [Frequently Asked Questions](https://github.com/huridocs/casebox/wiki/Frequently-asked-questions)
 
 # For Developers
