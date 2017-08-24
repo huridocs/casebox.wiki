@@ -1,4 +1,4 @@
-Casebox is a web-based system, you can easily upload/download documents, but how to seamlessly edit a word document without having to download, edit, and then upload the file back.
+Casebox is a web-based system, you can easily upload/download documents.
 
 You can attach files to any record by clicking “+” icon to the right of the Files or by “drag and drop”.
 
