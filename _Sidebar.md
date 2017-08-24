@@ -1,6 +1,6 @@
 # User Guide
 * [How to use Casebox](https://github.com/huridocs/casebox/wiki/How-to-use-Casebox)
-* [Permissions](https://github.com/huridocs/casebox/wiki/Permissions)
+* [Users and Permissions](https://github.com/huridocs/casebox/wiki/Users-Permissions)
 * [Working with files](https://github.com/huridocs/casebox/wiki/Working-with-files)
 * [Task management](https://github.com/huridocs/casebox/wiki/Task-management)
 * [Filtering and Search](https://github.com/huridocs/casebox/wiki/Filtering-and-search)
