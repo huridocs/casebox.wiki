@@ -1,8 +1,8 @@
 # User Guide
 * [How to use Casebox](https://github.com/huridocs/casebox/wiki/How-to-use-Casebox)
 * [Permissions](https://github.com/huridocs/casebox/wiki/Permissions)
-* [Task management](https://github.com/huridocs/casebox/wiki/Task-management)
 * [Working with files](https://github.com/huridocs/casebox/wiki/Working-with-files)
+* [Task management](https://github.com/huridocs/casebox/wiki/Task-management)
 * [Filtering and Search](https://github.com/huridocs/casebox/wiki/Filtering-and-search)
 * [Pivot tables and Charts](https://github.com/huridocs/casebox/wiki/Pivot-Charts)
 * [Frequently Asked Questions](https://github.com/huridocs/casebox/wiki/Frequently-asked-questions)
