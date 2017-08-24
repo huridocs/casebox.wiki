@@ -21,3 +21,4 @@ You will see various fields. Especially important are:
 
 The other fields are optional. For security reasons, only the administrator(s) can create new users and assign roles. 
 
+![casebox20](https://www.huridocs.org//wp-content/uploads/2017/08/account_casebox-1.png)
