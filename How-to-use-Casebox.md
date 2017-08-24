@@ -11,6 +11,7 @@ In case you would not remember your password, click on the link “Forgot passwo
 ![casebox02](https://www.huridocs.org/wp-content/uploads/2017/08/casebox_sign-out-1.png)
 
 3. Overview of the Casebox interface
+
 The main interface of Casebox contains three main functionalities:
 
 Folder tree (left): All contents is organized in one hierarchy. Select a folder to view its contents in the Grid.
@@ -20,11 +21,13 @@ Preview panel (right):  displays the selected item in the Grid. It is composed o
 ![casebox03](https://www.huridocs.org//wp-content/uploads/2017/08/casebox_interface.png)
 
 4. Types of documents
+
 The database allows to register various types of documents. When you click on New in the middle screen, you will get a list of these documents. Each type of document has a specific symbol, as follows: 
 
 ![casebox04](https://www.huridocs.org//wp-content/uploads/2017/08/caseboc_doctypes.png)
 
 5. Search for records
+
 You can find a record that you registered previously by searching in the “Search Casebox” box. For more advanced searches, use the filters.
 
 ![casebox05](https://www.huridocs.org//wp-content/uploads/2017/08/casebox_search.png)
