@@ -1,3 +1,9 @@
 You can set user permissions through accessing “Users” on the top right corner of your Casebox account. 
 
 ![casebox15](https://www.huridocs.org//wp-content/uploads/2017/08/Screen-Shot-2017-08-24-at-10.24.25.png)
+
+Activity stream 
+
+Activity stream gives a chronological overview of all the changes that have been made within a particular folder or on a particular case. It shows which records have been created and/or changed by who and when. Click on the nine dots, and select Activity stream.
+
+![casebox16](https://www.huridocs.org//wp-content/uploads/2017/08/Screen-Shot-2017-08-24-at-12.25.24.png) 
