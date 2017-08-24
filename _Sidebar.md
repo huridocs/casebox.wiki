@@ -5,6 +5,7 @@
 * [Task management](https://github.com/huridocs/casebox/wiki/Task-management)
 * [Filtering and Search](https://github.com/huridocs/casebox/wiki/Filtering-and-search)
 * [Pivot tables and Charts](https://github.com/huridocs/casebox/wiki/Pivot-Charts)
+* [Security](https://github.com/huridocs/casebox/wiki/Security)
 * [Frequently Asked Questions](https://github.com/huridocs/casebox/wiki/Frequently-asked-questions)
 
 # For Developers
