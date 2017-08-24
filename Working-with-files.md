@@ -16,3 +16,8 @@ In order to do so, you need first to install a small plugin called CBDav which y
 
 Double click an Office document, or click the Edit button in the preview panel, a popup will appear (use checkbox to hide it in the future).
 
+4. You can export a report of all records in a folder. Select the folder, and then click on the "more options" symbol with three dots, as indicated on the screenshot. 
+
+![casebox18](https://www.huridocs.org//wp-content/uploads/2017/08/export_casebox.png)
+
+Select "Export" and the content of the folder will be exported as an HTML file. 
