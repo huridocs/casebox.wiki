@@ -18,3 +18,5 @@ Click on "Account", and then select "Security".
 When two-factor authentication is enabled, you can select the preferred method. 
 
 ![casebox20](https://www.huridocs.org//wp-content/uploads/2017/08/choice_casebox.png)
+
+ 
