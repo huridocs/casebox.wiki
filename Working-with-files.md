@@ -10,7 +10,7 @@ You can also upload them by clicking “Upload”. Find the relevant file on the
 
 3. Casebox allows to edit and save documents and other files using Word, Excel, Powerpoint and the related tools in OpenOffice or LibreOffice without having to download and then upload the file concerned.
 
-In order to do so, you need first to install a small plugin called CBDav which you can download at https://www.casebox.org/userguide/cbdav/. This plugin works for Windows and Mac, select the appropriate version for your computer and install it according to the instructions given.
+In order to do so, you need first to install a plugin called CBDav which you can download at https://www.casebox.org/userguide/cbdav/. This plugin works for Windows and Mac, select the appropriate version for your computer and install it according to the instructions given.
 
 ![casebox08](https://www.huridocs.org//wp-content/uploads/2017/08/fileedit_casebox.png)
 
