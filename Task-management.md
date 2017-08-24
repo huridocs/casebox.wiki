@@ -7,8 +7,10 @@ In the example below, a task is added to the "Evidence" folder of the "John v. U
 ![casebox2](https://www.huridocs.org/wp-content/uploads/2017/08/casebox1.png)
 
 In order to keep an overview of your tasks, you can receive email notifications, when:
-* you are assigned a task A task is created; 
-* the task you had created is marked closed.  
+* you are assigned a task is created; 
+* the task you had created is marked complete.  
+
+It is also possible to respond directly to the e-mail. The response will be sent to your colleague's Inbox and will be visible on Casebox. The task owner can revoke the task so that it will be reopened. 
 
 Here is a list of 3 notifications received by Erik Norman in his email inbox:
 
