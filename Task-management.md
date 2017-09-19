@@ -21,8 +21,7 @@ In order to keep an overview of your tasks, you can receive email notifications,
 Here is a list of 3 notifications received by Erik Norman in his email inbox:
 
 
-![casebox3](https://www.huridocs.org/wp-content/uploads/2017/08/casebox3.png)
-
+![casebox3](https://www.huridocs.org//wp-content/uploads/2017/09/casebox_email_notifications.png)
 
 
 
