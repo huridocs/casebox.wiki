@@ -37,4 +37,4 @@ Here is a list of 3 notifications received by Erik Norman in his email inbox:
 5. When the power of smart folders is not enough, you can use the Filter (a button on the top-right corner near Preview) to view the content of any folder. 
 
 
-![casebox5](https://www.huridocs.org/wp-content/uploads/2017/08/casebox5.png)
+![casebox5](https://www.huridocs.org//wp-content/uploads/2017/09/casebox_search_tasks.png)
